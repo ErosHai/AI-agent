@@ -53,7 +53,7 @@ export default function App() {
         <button className="button" onClick={()=> setNum(num + 1 )}>
           点击
         </button>
-        <span>{`---${num} 次`}</span>
+        <output className='count'>{`${num} 次`}</output>
       </section>
 
       <footer>试着调整步长、增加计数，或在 <code>src/App.jsx</code> 里继续改造。</footer>
