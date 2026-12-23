@@ -3,14 +3,13 @@ import { useState } from "react";
 export default function App() {
   const [count, setCount] = useState(0);
   const [step, setStep] = useState(1);
-
   const [num, setNum] = useState(0)
 
   function updateCount(amount) {
     setCount((currentCount) => Math.max(0, currentCount + amount));
   }
 
-  function clickHandel(num) {
+  function clickHandel() {
     setNum(num + 1)
   }
 
