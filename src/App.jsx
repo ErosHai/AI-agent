@@ -10,6 +10,10 @@ export default function App() {
     setCount((currentCount) => Math.max(0, currentCount + amount));
   }
 
+  function clickHandel(num) {
+    setNum(num + 1)
+  }
+
   return (
     <main className="page">
       <header className="intro">
@@ -50,7 +54,7 @@ export default function App() {
           </select>
         </label>
 
-        <button className="button" onClick={()=> setNum(num + 1 )}>
+        <button className="button" onClick={clickHandel}>
           点击
         </button>
         <output className='count'>{`${num} 次`}</output>
